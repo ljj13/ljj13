@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="220" viewBox="0 0 920 220">
+<title>FogPurification • Hardware × Software</title>
+<style>@keyframes flow{to{stroke-dashoffset:-220}}@media(prefers-reduced-motion:no-preference){.pulse{animation:flow 6s linear infinite}}</style>
+<rect width="920" height="220" rx="20" fill="#101e30"/>
+<g stroke="#72c5ff" fill="none"><g opacity=".24" stroke-width="2"><path d="M938 14 H870 l-32 32 H786 M644 74 H600 l-44 -44 H495"/><path d="M938 42 H876 l-32 32 H786 M644 86 H594 l-44 -44 H481"/><path d="M938 70 H882 l-32 32 H786 M644 98 H588 l-44 -44 H467"/><path d="M938 98 H888 l-32 -32 H786 M644 110 H582 l-44 44 H453"/><path d="M938 126 H894 l-32 -32 H786 M644 122 H576 l-44 44 H439"/><path d="M938 154 H900 l-32 -32 H786 M644 134 H570 l-44 44 H425"/><path d="M938 182 H906 l-32 -32 H786 M644 146 H564 l-44 44 H411"/></g>
+<path class="pulse" stroke-width="3" stroke-dasharray="32 188" stroke-linecap="round" d="M460 110 H920"/>
+<rect x="644" y="39" width="142" height="142" rx="18" fill="#101e30" stroke-width="3"/>
+<rect x="655" y="50" width="120" height="120" rx="12" opacity=".4"/>
+<path stroke-width="10" d="M682 139v-56h31m-31 26h24m16 30v-56h14a14 14 0 0 1 0 28h-14"/>
+</g>
+<circle cx="667" cy="63" r="4" fill="#72c5ff"/>
+<text x="40" y="109" fill="#eaf4ff" font-family="Arial,sans-serif" font-size="55" font-weight="700" letter-spacing="-2">FogPurification</text>
+<text x="44" y="151" fill="#72c5ff" font-family="monospace" font-size="20" letter-spacing="3">HARDWARE × SOFTWARE</text></svg>

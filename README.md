@@ -1,8 +1,11 @@
 <div align="center">
 
-<img src="https://avatars.githubusercontent.com/u/111775747?v=4" width="180" alt="FogPurification avatar" />
+<img src="https://avatars.githubusercontent.com/u/111775747?v=4" width="85" alt="FogPurification avatar" />
 
-# FogPurification
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./profile-assets/header-dark.svg">
+  <img width="100%" src="./profile-assets/header-light.svg" alt="FogPurification · Hardware × Software">
+</picture>
 
 **从一份好奇心出发，做点有趣，也做点真正有用的东西。**
 
@@ -20,13 +23,11 @@
 
 ## 01 / ABOUT
 
-- 🎓 深圳大学 · 微电子科学与工程
-- ⚡ 关注 **嵌入式系统、硬件 / 软件协同与 Linux**
-- 🔧 喜欢折腾 **MCU、开发板、网络和实用工具**
-- 🧪 从 PCB / MCU 到 Embedded Linux，把想法做成真正能跑的东西
+深圳大学 · 微电子科学与工程
 
-> Building things from PCB to Linux.  
-> Exploring the boundary between hardware and software.
+喜欢从一块开发板开始，把硬件和软件连起来。平时写 MCU 固件、折腾嵌入式 Linux，也做些解决日常小问题的工具。
+
+**最近在做** · [Redmi Note 8 Pro 的 Linux 5.15 移植实验](https://github.com/ljj13/begonia_kernel_5.15)，从设备树和启动日志里追踪硬件初始化。
 
 ---
 
@@ -111,8 +112,8 @@ Tooling for working with WeChat Channels video files.
 
 <div align="center">
 
-<img height="190" src="./profile-assets/github-stats.svg" alt="GitHub Stats" />
-<img height="190" src="./profile-assets/top-languages.svg" alt="Top Languages" />
+<img width="48%" src="./profile-assets/github-stats.svg" alt="GitHub Stats" />
+<img width="48%" src="./profile-assets/top-languages.svg" alt="Top Languages" />
 
 </div>
 
@@ -122,7 +123,8 @@ Tooling for working with WeChat Channels video files.
 
 </div>
 
-### Profile Summary
+<details>
+<summary>展开查看贡献分布、语言统计和活跃时段</summary>
 
 <div align="center">
 
@@ -135,6 +137,8 @@ Tooling for working with WeChat Channels video files.
 <img width="47%" src="./profile-summary-card-output/transparent/4-productive-time.svg" alt="Productive Time" />
 
 </div>
+
+</details>
 
 ---
 
@@ -154,20 +158,25 @@ Tooling for working with WeChat Channels video files.
 
 ## 06 / METRICS
 
+<details>
+<summary>展开查看半年贡献日历与成就</summary>
+
 <div align="center">
 
 <img width="95%" src="./profile-assets/metrics.svg" alt="GitHub Metrics" />
 
 </div>
 
+</details>
+
 ---
 
 ## 07 / CONTRIBUTION SNAKE
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ljj13/me/output/github-contribution-grid-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ljj13/me/output/github-contribution-grid-snake.svg">
-  <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/ljj13/me/output/github-contribution-grid-snake.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ljj13/ljj13/output/github-contribution-grid-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ljj13/ljj13/output/github-contribution-grid-snake.svg">
+  <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/ljj13/ljj13/output/github-contribution-grid-snake.svg">
 </picture>
 
 ---
@@ -176,7 +185,10 @@ Tooling for working with WeChat Channels video files.
 
 <div align="center">
 
-<img width="95%" src="./profile-3d-contrib/profile-night-rainbow.svg" alt="3D Contribution Calendar" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-night-rainbow.svg">
+  <img width="100%" src="./profile-3d-contrib/profile-season.svg" alt="3D Contribution Calendar">
+</picture>
 
 </div>
 
@@ -184,6 +196,6 @@ Tooling for working with WeChat Channels video files.
 
 <div align="center">
 
-`C / C++ / Python` · `STM32` · `Embedded Linux` · `Hardware × Software`
+[FogPurification](https://github.com/ljj13)　·　[全部公开仓库 ↗](https://github.com/ljj13?tab=repositories)
 
 </div>

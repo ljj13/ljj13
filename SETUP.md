@@ -1,7 +1,7 @@
 # FogPurification 主页维护
 
-- [主页内容](https://github.com/ljj13/me#readme)由 main 分支 README.md 提供。此仓库名为 me，GitHub 账号页与本仓库各自独立。
-- [Pages 入口](https://ljj13.github.io/me/)使用 gh-pages 分支根目录的 index.html，暂时跳转至上述 README。保留同目录历史 SVG。更新 README 时无需重建跳转页。
+- [GitHub 个人主页](https://github.com/ljj13)展示公开同名仓库 ljj13/ljj13 默认分支根目录的 README.md。保持文件非空。
+- gh-pages 分支仅保留前往个人资料页的快捷入口和历史 SVG。主页展示不依赖 Pages。
 - output 分支由 snake.yml 更新，仅用于深浅两种贡献蛇图片。不要将它设为 Pages 发布源。
 
 ## 维护与检查
