@@ -6,7 +6,6 @@
 <br>
 <strong>从一份好奇心出发，做点有趣，也做点真正有用的东西。</strong>　
   <a href="https://github.com/ljj13?tab=repositories"><img align="middle" src="https://img.shields.io/badge/-Repositories-0A84FF?style=flat-square&logo=github&logoColor=white" alt="Projects" /></a>
-  <img align="middle" src="https://komarev.com/ghpvc/?username=ljj13&style=flat-square&label=PROFILE+VIEWS&color=0A84FF" alt="Profile views" title="徽章累计请求次数，可能包含重复访问" />
 </div>
 
 ### 01 / TECH STACK
